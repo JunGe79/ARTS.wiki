@@ -1,1 +1,1 @@
-Welcome to the ARTS wiki!
+I will persist to ARTS every week, this is to learn knowledge and memorize @Haoel.
